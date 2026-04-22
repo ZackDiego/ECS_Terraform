@@ -1,0 +1,28 @@
+# Terraform state files (VERY important)
+*.tfstate
+*.tfstate.*
+crash.log
+crash.*.log
+
+# Terraform local cache
+.terraform/
+.terraform.lock.hcl
+
+# Variable files with secrets (optional but recommended)
+*.tfvars
+*.tfvars.json
+
+# CLI config
+.terraformrc
+terraform.rc
+
+# Backup files
+*.backup
+*.swp
+
+# Logs
+*.log
+
+# Plan output (optional)
+tfplan
+*.tfplan
